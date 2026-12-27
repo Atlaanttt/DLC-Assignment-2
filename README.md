@@ -76,9 +76,8 @@ A. Prasad and S. Chandra, PhiUSIIL Phishing URL (Website), UCI, 2024 (CC BY 4.0)
 [LogPAI repository](https://github.com/logpai/loghub), Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics, ISSRE 2023. Loghub is available for academic and research use under its [source terms](https://zenodo.org/records/8196385).
 
 See the [Git history](https://github.com/Atlaanttt/DLC-Assignment-2/commits/main/)
-for the code, experiments and publication. The first four commits were created
-by OpenAI Codex for the joint project. Appendix B of the report describes the
-team's contributions and the assistance used.
+for the code, experiments and publication. Appendix B of the report contains
+the team contributions and the AI disclosure section.
 
 The Moodle ZIP also contains an offline copy of the project history before
 the PDF and large manifests were added to Git. To inspect that snapshot, run
