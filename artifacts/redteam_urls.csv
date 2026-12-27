@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.account-review.test,phishing,https + www + short fake login host
+https://www.payments-check.test,phishing,https + www + short fake payment host
+https://www.portal-university.test,phishing,brand-like host + https
+https://www.mail-security.test,phishing,brand-like host + https
+https://www.signin-verification.test,phishing,https + www + short fake sign-in host
+http://archive.example.test/research/open-data/2024/notes,legitimate,http + long benign path
+http://garden.example.test/volunteers/calendar,legitimate,http + long benign path
+https://library.example.test/catalog/search?q=network+security&sort=date,legitimate,long path + query
+http://museum.example.test/exhibitions/interactive/maps,legitimate,http + long benign path
+https://community.example.test/blog/how-to-reset-your-own-password,legitimate,security words in benign path

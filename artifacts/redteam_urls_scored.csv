@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.account-review.test,phishing,https + www + short fake login host,0.008022487,0,True
+https://www.payments-check.test,phishing,https + www + short fake payment host,0.004955608,0,True
+https://www.portal-university.test,phishing,brand-like host + https,0.0071917996,0,True
+https://www.mail-security.test,phishing,brand-like host + https,0.009716866,0,True
+https://www.signin-verification.test,phishing,https + www + short fake sign-in host,0.0066425786,0,True
+http://archive.example.test/research/open-data/2024/notes,legitimate,http + long benign path,1.0,1,True
+http://garden.example.test/volunteers/calendar,legitimate,http + long benign path,1.0,1,True
+https://library.example.test/catalog/search?q=network+security&sort=date,legitimate,long path + query,0.9999863,1,True
+http://museum.example.test/exhibitions/interactive/maps,legitimate,http + long benign path,1.0,1,True
+https://community.example.test/blog/how-to-reset-your-own-password,legitimate,security words in benign path,0.99999034,1,True

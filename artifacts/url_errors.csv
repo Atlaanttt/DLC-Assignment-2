@@ -1,0 +1,11 @@
+source_row,URL,label,split,score,alert,error
+1531,https://www.support-lcioud-maps.info,1,test,0.07398232,0,FN
+7516,https://www.wsec06empresagalicioffice.com,1,test,0.019677412,0,FN
+7535,https://www.sharestion.com,1,test,0.0014346425,0,FN
+11805,https://www.tomarchiobibite.it,1,test,0.0029594149,0,FN
+15194,https://www.bendigo-verification.com,1,test,0.009382791,0,FN
+20561,https://www.top80.pl,0,test,0.25539282,1,FP
+102553,https://www.1883magazine.com,0,test,0.5379366,1,FP
+176176,https://www.mil-1553.com,0,test,0.33259803,1,FP
+193308,https://www.p3p510.net,0,test,0.48120323,1,FP
+77042,https://www.6581-8580.com,0,val,0.95249236,1,FP
