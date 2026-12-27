@@ -1,0 +1,4 @@
+*.pdf binary
+*.pt binary
+*.joblib binary
+*.csv -text whitespace=cr-at-eol
