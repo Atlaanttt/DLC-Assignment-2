@@ -76,10 +76,18 @@ A. Prasad and S. Chandra, PhiUSIIL Phishing URL (Website), UCI, 2024 (CC BY 4.0)
 [LogPAI repository](https://github.com/logpai/loghub), Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics, ISSRE 2023. Loghub is available for academic and research use under its [source terms](https://zenodo.org/records/8196385).
 
 See the [Git history](https://github.com/Atlaanttt/DLC-Assignment-2/commits/main/)
-for the code, experiments and publication. Appendix B of the report contains
-the team contributions and the AI disclosure section.
+for the code, experiments and publication. Appendix B describes the team's
+contributions and how to reproduce the experiments.
 
-The Moodle ZIP also contains an offline copy of the project history before
-the PDF and large manifests were added to Git. To inspect that snapshot, run
-`git clone history.bundle review-copy` and `git -C review-copy log --oneline`.
-The ZIP includes the PDF and both split manifests as separate files.
+The Moodle ZIP includes a Git bundle with the four publication commits for
+this edition. To inspect the history offline, run the following commands
+from the extracted ZIP folder:
+
+```powershell
+git clone history.bundle review-copy
+git -C review-copy log --oneline
+```
+
+The newest commit in that copy identifies the submitted report. The PDF
+is in the project root in the Moodle ZIP and in `report/` on GitHub.
+Both versions use identical code, model files and split manifests.
